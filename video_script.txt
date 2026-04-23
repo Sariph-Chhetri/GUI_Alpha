@@ -1,0 +1,17 @@
+VIDEO SCRIPT — Simple Counter App
+
+Hi, this is my Simple Counter App, built using HTML, CSS, and JavaScript. The prototype
+was designed in Figma which shows the core layout, a title, a count display, and a single
+button.
+
+Looking at the code, the HTML has a container div, a counter element, and a Click Me
+button. The CSS styles the page with a light background and a white card container with a
+box shadow. In javascript, we have a variable called count starts at zero which increases
+the count by 1 everytime we click it.
+
+Now let's see it in action. The page loads with Count at zero. Every time I click the button,
+the count increases by one. The label updates instantly without any page reload. That's the
+core interaction.
+
+So in summary, This is a simple but functional GUI with a clear state change triggered by
+user interaction, matching the prototype layout. Thank you.
